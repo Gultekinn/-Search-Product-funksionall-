@@ -1,0 +1,40 @@
+# Automation Exercise - Search Functionality Manual Testing
+
+## 📌 Project Overview
+This repository contains manual test documentation for the **Search Module** of the [Automation Exercise](https://automationexercise.com/products) platform. The project focuses on verifying product retrieval accuracy, system feedback for various input types, and defect reporting.
+
+## 🛠 Testing Scope & Scenarios
+* **Functional Search:** Validating the system's ability to retrieve products based on specific keywords.
+* **Negative Testing:** Checking system behavior when searching for non-existent or random strings.
+* **Empty Input Logic:** Verifying if the system displays all products when the search field is left blank.
+* **Feedback Verification:** Ensuring appropriate messages (e.g., "Searched Products") are displayed to the user.
+
+## 🧪 Methodologies & Techniques
+* **Black Box Testing:** Verification performed entirely through the UI.
+* **Positive & Negative Testing:** Execution of both valid user paths and intentional error scenarios.
+* **Error Guessing:** Specifically testing for missing feedback messages during invalid queries.
+
+## 💻 Test Environment
+* **URL:** [https://automationexercise.com/products](https://automationexercise.com/products)
+* **OS:** Windows 11 Pro
+* **Browser:** Google Chrome 
+* **Status:** Production Environment
+
+## 📂 Deliverables
+* **Test Case & Bug Report Suite:** [https://docs.google.com/spreadsheets/d/1r3DqX5gA-lExx-yZra-gO3ESdG6DIkQtafTPUuO_L84/edit?usp=sharing]
+
+## 🚨 Identified Defect (Bug Report)
+**BUG_001: Missing "No products found" message**
+* **Description:** When a non-existent or random string is searched, the "No products found" message fails to appear, leaving the user with an empty screen.
+* **Severity:** Medium (P2)
+* **Priority:** Medium (P3)
+* **Reference:** TC_SEARCH_03
+
+---
+**Contact Information**
+* **QA Engineer:** Gültekin Azizova
+* **Focus:** Manual QA Tester
+* **Mail:** gultkinzizova93@gmail.com
+* **LinkedIn:** [https://www.linkedin.com/in/g%C3%BClt%C9%99kin-%C9%99zizova-a71499272/]
+
+
